@@ -1,0 +1,3 @@
+# Arr! Keep generated .NET build artifacts out of the repository.
+**/bin/
+**/obj/
